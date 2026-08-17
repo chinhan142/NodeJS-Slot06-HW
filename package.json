@@ -1,0 +1,28 @@
+{
+  "name": "session06-nosql-hw",
+  "version": "1.0.0",
+  "description": "Session 06 NoSQL Homework Solutions",
+  "main": "index.js",
+  "scripts": {
+    "bai1": "node bai1-schema-validation/index.js",
+    "bai2": "node bai2-logic-operators/index.js",
+    "bai3": "node bai3-embedded-document/index.js",
+    "bai4": "node bai4-populate-relationship/index.js",
+    "bai5": "node bai5-missing-fields/index.js",
+    "run-all": "npm run bai1 && npm run bai2 && npm run bai3 && npm run bai4 && npm run bai5"
+  },
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "nosql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.3.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^9.1.8"
+  }
+}
